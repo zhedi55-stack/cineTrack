@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Paramètres"
+        android:textColor="@android:color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Ch.2: Switch pour le mode sombre -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mode sombre"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchDarkMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:thumbTint="#E50914"
+        android:trackTint="#3D0000" />
+
+    <!-- Ch.4: ToggleButton — activer/désactiver les notifications -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notifications"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+    <ToggleButton
+        android:id="@+id/toggleNotifications"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"
+        android:textOn="Activées"
+        android:textOff="Désactivées"
+        android:checked="true"
+        android:backgroundTint="#E50914"
+        android:textColor="@android:color/white" />
+
+    <!-- Ch.2: CheckBox — filtrer uniquement les films bien notés -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Filtres de recherche"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+    <CheckBox
+        android:id="@+id/checkBoxTopRated"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Afficher uniquement les films bien notés (≥ 7/10)"
+        android:textColor="#CCCCCC"
+        android:textSize="14sp"
+        android:buttonTint="#E50914" />
+
+</LinearLayout>
