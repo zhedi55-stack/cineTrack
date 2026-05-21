@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Ch.4: <merge> évite un ViewGroup redondant quand ce layout est inclus
+    dans un parent LinearLayout vertical (via <include>).
+-->
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Ch.4: SearchView pour la saisie de requête -->
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/searchView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E1E1E"
+        android:padding="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:paddingTop="4dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Trier par :"
+            android:textColor="#AAAAAA"
+            android:textSize="13sp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Ch.4: Spinner pour trier les résultats (Popularité / Note / Date) -->
+        <Spinner
+            android:id="@+id/spinnerSort"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="#E50914"
+            android:popupBackground="#1E1E1E" />
+
+        <!-- Ch.4: ToggleButton — filtre «Top Rated» (>7/10) -->
+        <ToggleButton
+            android:id="@+id/toggleTopRated"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:layout_marginStart="8dp"
+            android:textOn="Top ✓"
+            android:textOff="Top"
+            android:textColor="@android:color/white"
+            android:background="#E50914"
+            android:textSize="12sp"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp" />
+
+    </LinearLayout>
+
+</merge>
